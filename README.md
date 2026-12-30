@@ -1,46 +1,52 @@
 <p align="center">
   <a href="https://play.google.com/store/apps/dev?id=7086930298279250852" target="_blank">
-    <img alt="" src="https://github-production-user-asset-6210df.s3.amazonaws.com/125717930/246971879-8ce757c3-90dc-438d-807f-3f3d29ddc064.png" width=500/>
+    <img alt="KBY-AI: face recognition, liveness detection, and ID verification SDKs" src="https://github-production-user-asset-6210df.s3.amazonaws.com/125717930/246971879-8ce757c3-90dc-438d-807f-3f3d29ddc064.png" width=500/>
   </a>  
 </p>
 
-### Our facial recognition algorithm is globally top-ranked by NIST in the FRVT 1:1 leaderboards. <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>  
-[Latest NIST FRVT evaluation report 2024-12-20](https://pages.nist.gov/frvt/html/frvt11.html)  
+# ID Card Recognition Server SDK for Linux and Docker (ID Document OCR)
 
-![FRVT Sheet](https://github.com/user-attachments/assets/16b4cee2-3a91-453f-94e0-9e81262393d7)
+This repository demonstrates the KBY-AI ID Card Recognition server SDK for Linux and Docker. It provides ID document OCR for ID cards, passports, and driver's licenses from more than 200 countries through a REST API.
 
-#### 🆔 ID Document Liveness Detection - Linux - [Here](https://web.kby-ai.com)  <span><img src="https://github.com/kby-ai/.github/assets/125717930/bcf351c5-8b7a-496e-a8f9-c236eb8ad59e" alt="badge" width="36" height="20"></span>
-#### 🤗 Hugging Face - [Here](https://huggingface.co/spaces/kby-ai/IDCardRecognition)
-#### 📚 Product & Resources - [Here](https://github.com/kby-ai/Product)
-#### 🛟 Help Center - [Here](https://docs.kby-ai.com)
-#### 💼 KYC Verification Demo - [Here](https://github.com/kby-ai/KYC-Verification-Demo-Android)
-#### 🙋‍♀️ Docker Hub - [Here](https://hub.docker.com/r/kbyai/idcard-recognition)
+## Quick Start
+
+Pull and run the prebuilt Docker image:
+
 ```bash
 sudo docker pull kbyai/idcard-recognition:latest
 sudo docker run -e LICENSE="xxxxx" -p 8082:8080 -p 9002:9000 kbyai/idcard-recognition:latest
 ```
 
-# IDCardRecognition-Docker
+## Resources
 
-## Introduction
+- **Online demo:** [web.kby-ai.com](https://web.kby-ai.com)
+- **Documentation:** [KBY-AI Help Center](https://docs.kby-ai.com)
+- **Docker Hub:** [kbyai/idcard-recognition](https://hub.docker.com/r/kbyai/idcard-recognition)
+- **Hugging Face:** [KBY-AI demo on Hugging Face](https://huggingface.co/spaces/kby-ai/IDCardRecognition)
+- **All products:** [KBY-AI product catalog](https://github.com/kby-ai/Product)
+- **KYC demo:** [KYC Verification Demo for Android](https://github.com/kby-ai/KYC-Verification-Demo-Android)
 
-This repo demonstrates the server-based recognition capabilities for `ID card`, `passport`, and `driver's license`.<br/>
-At the core of this project lies the `ID Card Recognition SDK`, which has been developed to provide comprehensive support for recognizing `ID card`, `passport`, and `driver's license` from 200+ countries.
+## NIST FRTE Evaluation
 
-### ◾ID Card Recognition SDK Main Functionalities
+KBY-AI's face recognition algorithm is ranked among the top performers in the NIST Face Recognition Technology Evaluation (FRTE) 1:1, formerly known as FRVT. See the [NIST FRTE 1:1 report](https://pages.nist.gov/frvt/html/frvt11.html).
 
-  | Surpported ID Type      | Functionalities | Release Type |
+![KBY-AI results in the NIST FRTE 1:1 evaluation, 2024-12-20](https://github.com/user-attachments/assets/16b4cee2-3a91-453f-94e0-9e81262393d7)
+
+### ID Card Recognition SDK Features
+
+  | Supported ID Type      | Functionalities | Release Type |
   |------------------|------------------|------------------|
-  | ID Card        | Extracting Information(OCR)    | Android(`Kotlin & Java`) |
-  | Passport        | Scanning Barcode    | iOS(`Swift & Objectiv-C`) |
-  | Driver License        | Parsing MRZ    | Flutter(`Dart`) |
-  |         | Auto Capturing    | Web Front-end(`Javascript`) |
-  |         | Scanning QR code        | Server-Windows(`Python`) |
-  |         | Supporting 200+ Countries' ID Documents        | Server-Linux(`Python`) |
-  |         | Supporting 130+ Languages        |  |
+  | ID Card        | Data Extraction (OCR)    | Android (Kotlin & Java) |
+  | Passport        | Barcode Scanning    | iOS (Swift & Objective-C) |
+  | Driver License        | MRZ Parsing    | Flutter (Dart) |
+  |         | Auto-Capture    | Web Front-end (JavaScript) |
+  |         | QR Code Scanning        | Server-Windows (Python) |
+  |         | ID Documents from 200+ Countries        | Server-Linux (Python) |
+  |         | 130+ Languages        |  |
   |         | ID Document Detection        |  |
 
-### ◾ID Card Recognition Product List
+### ID Card Recognition Repositories
+
   | No.      | Repository | Release Type |
   |------------------|------------------|------------------|
   | 1        | [ID Card Recognition - Android](https://github.com/kby-ai/IDCardRecognition-Android)    | Android |
@@ -53,50 +59,57 @@ At the core of this project lies the `ID Card Recognition SDK`, which has been d
   | 8        | [ID Card Liveness Detection - Linux](https://github.com/kby-ai/ID-Document-Liveness-Detection-Docker)        | Server-Linux |
 
 ## Try the API
-### Online Demo
-  You can test the `SDK` against static images [here](https://web.kby-ai.com).</br>  
-  ![image](https://github.com/kby-ai/IDCardRecognition-Docker/assets/125717930/ff395174-d3e9-4198-bfc8-6024a8c31734)
 
-### Documentation
-https://docs.kby-ai.com/help/product/id-card-sdk
+### Online Demo
+
+Test the SDK with your own images in the [KBY-AI online demo](https://web.kby-ai.com).
+  ![ID card recognition server example](https://github.com/kby-ai/IDCardRecognition-Docker/assets/125717930/ff395174-d3e9-4198-bfc8-6024a8c31734)
+
+## Documentation
+
+See the [ID card SDK documentation](https://docs.kby-ai.com/help/product/id-card-sdk).
 
 ### Postman
-  To test the `API`, you can use `Postman`. Here are the endpoints for testing:
-  - Test with an image file: Send a `POST` request to `http://18.221.33.238:8082/idcard_recognition`.
-  - Test with a `base64-encoded` image: Send a `POST` request to `http://18.221.33.238:8082/idcard_recognition_base64`.
 
-    You can download the `Postman` collection to easily access and use these endpoints. [click here](https://github.com/kby-ai/IDCardRecognition-Docker/tree/main/postman/kby-ai-idcard.postman_collection.json)
-    
-    ![image](https://github.com/kby-ai/IDCardRecognition-Docker/assets/125717930/0ec93826-76d7-47a7-9065-6bd353bc79b3)
+  You can test the API with Postman using these endpoints:
+  - Image file: send a `POST` request to `http://18.221.33.238:8082/idcard_recognition`.
+  - Base64-encoded image: send a `POST` request to `http://18.221.33.238:8082/idcard_recognition_base64`.
+
+    Download the [Postman collection](https://github.com/kby-ai/IDCardRecognition-Docker/tree/main/postman/kby-ai-idcard.postman_collection.json) to get started quickly.
+
+    ![ID card recognition server example](https://github.com/kby-ai/IDCardRecognition-Docker/assets/125717930/0ec93826-76d7-47a7-9065-6bd353bc79b3)
 
 ## SDK License
 
-This project uses `KBY-AI`'s `ID card recognition server SDK`, which requires a license per machine.
+This SDK requires a license for each machine it runs on.
 
-- The code below shows how to use the license: https://github.com/kby-ai/IDCardRecognition-Docker/blob/9f8138fa83d39a80a95e71b52048dbfc6579558c/app.py#L14-L25
+This code shows how to activate the SDK with your license key:
 
-- To request the license, please provide us with the `machine code` obtained from the `getMachineCode` function.
+https://github.com/kby-ai/IDCardRecognition-Docker/blob/9f8138fa83d39a80a95e71b52048dbfc6579558c/app.py#L14-L25
 
-#### Please contact us:</br>
-🧙`Email:` contact@kby-ai.com</br>
-🧙`Telegram:` [@kbyaisupport](https://t.me/kbyaisupport)</br>
-🧙`WhatsApp:` [+1 (334) 840-2323](https://wa.me/+13348402323)</br>
-🧙`Discord:` [KBY-AI Community](https://discord.gg/dRQgmnEDR)</br>
+To request a license, send us the machine code returned by the `getMachineCode` function:
 
-## How to run
+- **Email:** [contact@kby-ai.com](mailto:contact@kby-ai.com)
+- **Telegram:** [@kbyaisupport](https://t.me/kbyaisupport)
+- **WhatsApp:** [+1 (334) 840-2323](https://wa.me/+13348402323)
+- **Discord:** [KBY-AI Community](https://discord.gg/dRQgmnEDR)
+
+## How to Run
 
 ### 1. System Requirements
-  - `CPU`: `2` cores or more (Recommended: `2` cores)
-  - `RAM`: `4GB` or more (Recommended: `8GB`)
-  - `HDD`: `4GB` or more (Recommended: `8GB`)
-  - `OS`: `Ubuntu 20.04` or later
+
+  - CPU: 2 cores or more (Recommended: 2 cores)
+  - RAM: 4GB or more (Recommended: 8GB)
+  - HDD: 4GB or more (Recommended: 8GB)
+  - OS: Ubuntu 20.04 or later
 
 ### 2. Setup and Test
-  - Clone the project:
+
+  - Clone the repository:
     ```bash
     git clone https://github.com/kby-ai/IDCardRecognition-Docker.git
     ```
-  - Download the model from `Google Drive`: [click here](https://drive.google.com/file/d/1fmTUG7a9IoMA8QiXR9A0xf3Cr6D5UkdC/view)
+  - Download the [model files from Google Drive](https://drive.google.com/file/d/1fmTUG7a9IoMA8QiXR9A0xf3Cr6D5UkdC/view).
     ```bash
     cd IDCardRecognition-Docker
     
@@ -104,90 +117,88 @@ This project uses `KBY-AI`'s `ID card recognition server SDK`, which requires a 
     
     unzip data.zip
     ```
-  - Build the `Docker` image:
+  - Build the Docker image:
     ```bash
     sudo docker build --pull --rm -f Dockerfile -t kby-ai-idcard:latest .
     ```
-  - Run the `Docker` container:
+  - Run the Docker container:
     ```bash
     sudo docker run -v ./license.txt:/root/kby-ai-idcard/license.txt -p 8082:8080 -p 9002:9000 kby-ai-idcard:latest
     ```
-  - Send us the `machine code` and then we will give you a `license key`.
-  
-    After that, update the `license.txt` file by overwriting the license key that you received. Then, run the `Docker` container again.
-    
-    ![image](https://github.com/kby-ai/IDCardRecognition-Docker/assets/125717930/deab4a80-ae99-4646-a37d-b1441cff4dde)
-    
-    ![image](https://github.com/kby-ai/IDCardRecognition-Docker/assets/125717930/7994cecd-05fb-42e7-a21d-986da0e2d796)
+  - Send us the machine code to receive your license key.
 
-  - To test the `API`, you can use `Postman`. Here are the endpoints for testing:
+    Then replace the contents of `license.txt` with the license key you received, and run the Docker container again.
 
-    Test with an image file: Send a `POST` request to `http://{xx.xx.xx.xx}:8082/idcard_recognition`.
-    
-    Test with a `base64-encoded` image: Send a `POST` request to `http://{xx.xx.xx.xx}:8082/idcard_recognition_base64`.
-    
-    You can download the Postman collection to easily access and use these endpoints. [click here](https://github.com/kby-ai/IDCardRecognition-Docker/tree/main/postman/kby-ai-idcard.postman_collection.json)
+    ![ID card recognition server example](https://github.com/kby-ai/IDCardRecognition-Docker/assets/125717930/deab4a80-ae99-4646-a37d-b1441cff4dde)
 
-### 3. Execute the Gradio demo
-  - Setup Gradio
-    Ensure that you have the necessary dependencies installed. 
-    
-    `Gradio` requires `Python 3.6` or above. 
-    
-    You can install Gradio using pip by running the following command:
+    ![ID card recognition server example](https://github.com/kby-ai/IDCardRecognition-Docker/assets/125717930/7994cecd-05fb-42e7-a21d-986da0e2d796)
+
+  - Test the API with Postman using these endpoints:
+
+    Image file: send a `POST` request to `http://{xx.xx.xx.xx}:8082/idcard_recognition`.
+
+    Base64-encoded image: send a `POST` request to `http://{xx.xx.xx.xx}:8082/idcard_recognition_base64`.
+
+    Download the [Postman collection](https://github.com/kby-ai/IDCardRecognition-Docker/tree/main/postman/kby-ai-idcard.postman_collection.json) to get started quickly.
+
+### 3. Run the Gradio Demo
+
+  - Install Gradio
+    Make sure the required dependencies are installed.
+
+    Gradio requires Python 3.6 or later.
+
+    Install Gradio with pip:
     ```bash
     pip install gradio
     ```
-  - Run the demo
-    Run it using the following command:
+  - Run the demo:
     ```bash
     cd gradio
     python demo.py
     ```
-  - You can test within the following `URL`:    
-    `http://127.0.0.1:9000`
-    
+  - Open the demo at `http://127.0.0.1:9000`.
+
 ## About SDK
 
 ### 1. Initializing the SDK
 
-- Step One
+**Step 1**
 
-  First, obtain the `machine code` for activation and request a license based on the `machine code`.
+  Get the machine code and use it to request a license.
   ```python
   machineCode = getMachineCode()
   print("machineCode: ", machineCode.decode('utf-8'))
   ```
-  
-- Step Two
 
-  Next, activate the `SDK` using the received license.
+**Step 2**
+
+  Activate the SDK with the license you received.
   ```python
   setActivation(license.encode('utf-8'))
   ```  
-  If activation is successful, the return value will be `SDK_SUCCESS`. Otherwise, an error value will be returned.
+  Returns `SDK_SUCCESS` if activation succeeds, or an error code otherwise.
 
-- Step Three
+**Step 3**
 
-  After activation, call the initialization function of the `SDK`.
+  After activation, initialize the SDK.
   ```python
   initSDK()
   ```
-  If initialization is successful, the return value will be `SDK_SUCCESS`. Otherwise, an error value will be returned.
+  Returns `SDK_SUCCESS` if initialization succeeds, or an error code otherwise.
 
 ### 2. APIs
 
   - ID Card Recognition
 
-    The SDK provides a single `API` for `ID card recognition`.
-    
-    The function can be used as follows:
+    A single function performs ID card recognition.
+
+    Example:
 
     ```python
     ret = idcardRecognition(base64_image.encode('utf-8'))
     ```
-    
-    The function accepts only one parameter, which should be the `base64-encoded` format of the image (e.g., `JPG`, `PNG`, etc.).
 
-    If the recognition is successful, the function will return a `JSON-formatted` string containing the recognized information. In case of failure, the return value will be `NULL`.
+    The function takes one parameter: the base64-encoded image (such as JPG or PNG).
 
+    It returns the recognized information as a JSON string, or `NULL` if recognition fails.
